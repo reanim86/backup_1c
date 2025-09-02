@@ -1,0 +1,1 @@
+mountvol D: \\?\Volume{bbab334f-c405-4fb5-9ebd-df13a3d3296b}\
